@@ -10,5 +10,6 @@ def driver():
     opts.app = os.path.abspath("apps/ApiDemos-debug.apk")
     opts.set_capability("appium:noSign", True)
     d = webdriver.Remote("http://127.0.0.1:4723", options=opts)
+    d.implicitly_wait(5)
     yield d
     d.quit()
