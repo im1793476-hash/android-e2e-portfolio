@@ -3,4 +3,4 @@
 .venv/
 report.html
 *.log
-.deepeval/
+.deepeval/screenshots/
